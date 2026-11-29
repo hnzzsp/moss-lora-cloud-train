@@ -13,7 +13,7 @@
 
 ## 仓库内容
 
-- `data/atsuko_character/10_atsuko/` — 6 张同设定亚津子图 + caption（正面/左右45°/左右90°/校园全身）
+- `data/atsuko_character/10_atsuko/` — 6 张同设定亚津子图 + caption（正面/左右45°/左右90°/校园全身），路径 `data/atsuko_character/10_atsuko/`
 - `moss_lora_colab.ipynb` — 完整 Colab 训练流程
 
 ## 数据集说明
